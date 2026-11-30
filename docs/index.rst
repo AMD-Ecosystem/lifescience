@@ -17,6 +17,10 @@ The AMD Life Science libraries provide the following tools for life science acce
 - **MONAI Model Zoo**: A collection of MONAI Bundle models with AMD ROCm inference overlays for validated segmentation workloads on AMD Instinct™ GPUs.
 - **MONAILabel**: An interactive medical image labeling framework with Early Access AMD GPU support on ROCm.
 - **geometric-nn-ops**: A GPU kernel library for geometry-aware neural networks, including triangle operations for protein structure prediction.
+- **minimap2**: A GPU-accelerated pairwise sequence aligner for long reads and assemblies, supporting Oxford Nanopore and PacBio reads against large reference genomes on AMD Instinct GPUs.
+- **DeepVariant**: Google's deep-learning germline variant caller, enabled on AMD Instinct GPUs via TensorFlow-ROCm, with accuracy identical to the upstream release.
+- **genomics-toolkit**: AMD's open, GPU-accelerated genomics stack for end-to-end secondary analysis — raw reads (FASTQ) to called variants (VCF) — on AMD Instinct GPUs.
+- **NVFlare**: A framework-transparent enablement of NVIDIA Flare's privacy-preserving federated learning SDK on AMD Instinct GPUs via PyTorch-ROCm, with no code changes required.
 
 These tools are integrated into a comprehensive workflow supporting a variety of life science applications on AMD GPUs.
 
@@ -30,6 +34,10 @@ These tools are integrated into a comprehensive workflow supporting a variety of
     - `MONAI Model Zoo on ROCm <https://rocm.docs.amd.com/projects/monai-model-zoo/en/docs-26.08/>`_
     - `MONAILabel <https://rocm.docs.amd.com/projects/monailabel/en/docs-26.08/>`_
     - `geometric-nn-ops <https://rocm.docs.amd.com/projects/geometric-nn-ops/en/docs-26.10/>`_
+    - `minimap2 <https://rocm.docs.amd.com/projects/minimap2/en/docs-26.11/>`_
+    - `DeepVariant <https://rocm.docs.amd.com/projects/deepvariant/en/docs-26.11/>`_
+    - `genomics-toolkit <https://rocm.docs.amd.com/projects/genomics-toolkit/en/docs-26.11/>`_
+    - `NVFlare <https://rocm.docs.amd.com/projects/nvflare/en/docs-26.11/>`_
 
   .. grid-item-card:: Related content
 

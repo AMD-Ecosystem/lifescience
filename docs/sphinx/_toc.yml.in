@@ -22,6 +22,14 @@ subtrees:
     title: MONAILabel
   - url: https://rocm.docs.amd.com/projects/geometric-nn-ops/en/docs-26.10/
     title: geometric-nn-ops
+  - url: https://rocm.docs.amd.com/projects/minimap2/en/docs-26.11/
+    title: minimap2
+  - url: https://rocm.docs.amd.com/projects/deepvariant/en/docs-26.11/
+    title: DeepVariant
+  - url: https://rocm.docs.amd.com/projects/genomics-toolkit/en/docs-26.11/
+    title: genomics-toolkit
+  - url: https://rocm.docs.amd.com/projects/nvflare/en/docs-26.11/
+    title: NVFlare
 
 - caption: Related content
   entries:

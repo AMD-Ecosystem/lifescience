@@ -24,9 +24,9 @@ if os.environ.get("READTHEDOCS", "") == "True":
     html_context["READTHEDOCS"] = True
 project = "ROCm for Life Science"
 
-version = "26.10"
+version = "26.11"
 release = version
-html_title = "AMD Life Science 26.10 documentation"
+html_title = "AMD Life Science 26.11 documentation"
 author = "Advanced Micro Devices, Inc."
 copyright = "Copyright (c) 2026 Advanced Micro Devices, Inc. All rights reserved."
 setting_all_article_info = True
@@ -46,7 +46,7 @@ there exists a non-null value mapped to docs_header_version, then the header in
 the documentation page will contain the given version string.
 '''
 html_context = {
-    "docs_header_version": "26.10"
+    "docs_header_version": "26.11"
 }
 
 html_static_path = ["sphinx/static/css"]
