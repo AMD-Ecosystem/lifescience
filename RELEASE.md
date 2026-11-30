@@ -8,11 +8,11 @@ The following are notable new features and improvements in AMD Life Science 26.1
 
 - **minimap2 2.31:** This is the first AMD Life Science release of minimap2. minimap2 is the standard open-source pairwise aligner for long reads and assemblies (Oxford Nanopore and PacBio HiFi/CLR). The GPU-accelerated chaining (`--gpu-chain`) and base-level alignment (`--gpu-align`) stages run on AMD Instinct GPUs via ROCm/HIP, while indexing and seeding remain on the CPU. Without the GPU options the binary is compatible with upstream minimap2 2.31 and produces identical output. All 632 tests pass on MI300X, MI325X, and MI355X across Ubuntu 24.04, Ubuntu 26.04, RHEL 9, and SLES 15.7.
 
-- **DeepVariant 1.10.0 (EA):** This is the first AMD Life Science release of DeepVariant. DeepVariant is Google's deep-learning germline variant caller that transforms aligned reads (BAM/CRAM) into high-accuracy VCF variant calls using a convolutional neural network. The ROCm port is framework-transparent — no model weights, C++ kernels, or inference logic are modified; only the build scripts move to TensorFlow-ROCm 2.19.1. GPU acceleration applies to the `call_variants` stage only. Accuracy on HG003 whole-genome is SNP F1 0.996136 and INDEL F1 0.995980, identical to the upstream image.
+- **DeepVariant 1.10.0 (EA):** This is the first AMD Life Science release of DeepVariant. DeepVariant is Google's deep-learning germline variant caller that transforms aligned reads (BAM/CRAM) into high-accuracy VCF variant calls using a convolutional neural network. The ROCm port is framework-transparent — no model weights, C++ kernels, or inference logic are modified; only the build scripts move to TensorFlow on ROCm 2.19.1. GPU acceleration applies to the `call_variants` stage only. Accuracy on HG003 whole-genome is SNP F1 0.996136 and INDEL F1 0.995980, identical to the upstream image.
 
 - **genomics-toolkit 26.11 (EA):** This is the first AMD Life Science release of genomics-toolkit. genomics-toolkit is AMD's open, GPU-accelerated end-to-end genomics pipeline — raw reads (FASTQ) in, called variants (VCF) out — delivered as a single self-contained container. It supports both a long-read lane (minimap2 → Clair3) and a short-read lane (minimap2 → DeepVariant), with an optional joint-genotyping step via GLnexus. All nine pipeline gates pass on MI300X, MI325X, and MI355X, including GIAB HG003 accuracy scoring with hap.py.
 
-- **NVFlare 2.8.1:** This is the first AMD Life Science release of NVFlare. NVFlare is NVIDIA's open-source federated learning SDK, enabling multiple sites to train a shared model without sharing data — the pattern regulated healthcare requires. The AMD enablement is framework-transparent: a single additive shim routes GPU discovery through `rocm-smi` when `nvidia-smi` is absent; no GPU kernels are written and the public API is unchanged. All 34 tests pass on MI300X and MI355X across Ubuntu 24.04 and Ubuntu 26.04.
+- **NVFlare 2.8.1:** This is the first AMD Life Science release of NVFlare. NVFlare is NVIDIA's open-source federated learning SDK, enabling multiple sites to train a shared model without sharing data, a data privacy pattern often required by healthcare regulations. The AMD enablement is framework-transparent: a single additive shim routes GPU discovery through `rocm-smi` when `nvidia-smi` is absent; no GPU kernels are written and the public API is unchanged. All 34 tests pass on MI300X and MI355X across Ubuntu 24.04 and Ubuntu 26.04.
 
 ## AMD Life Science components
 
@@ -119,7 +119,7 @@ This release is the first AMD Life Science release of DeepVariant.
 
 #### Added
 
-- **GPU-accelerated variant calling:** The `call_variants` CNN inference stage runs on AMD Instinct GPUs via TensorFlow-ROCm 2.19.1. A whole HG003 Illumina genome completes end to end in 23.2 minutes on one MI355X.
+- **GPU-accelerated variant calling:** The `call_variants` CNN inference stage runs on AMD Instinct GPUs via TensorFlow on ROCm 2.19.1. A whole HG003 Illumina genome completes end to end in 23.2 minutes on one MI355X.
 - **Drop-in compatibility:** The same Docker-based workflow, command-line flags, and model checkpoints used with upstream DeepVariant work without modification.
 - **All model types included:** WGS, WES, PACBIO, ONT_R104, HYBRID_PACBIO_ILLUMINA, MASSEQ, and RNASEQ checkpoints are included in the image.
 
