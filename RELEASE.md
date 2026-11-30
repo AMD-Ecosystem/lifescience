@@ -214,39 +214,6 @@ The following table lists the versions of AMD Life Science components for AMD Li
 
 ```{note}
 
-hipCIM, MONAI on ROCm, MONAI Model Zoo, and MONAILabel have been available since the [AMD Life Science 26.08](https://rocm.docs.amd.com/projects/lifescience/en/docs-26.08/) release. There are no changes to those components in the current release.
+hipCIM, MONAI on ROCm, MONAI Model Zoo, and MONAILabel have been available since the [AMD Life Science 26.08](https://rocm.docs.amd.com/projects/lifescience/en/docs-26.08/) release, and geometric-nn-ops has been available since the [AMD Life Science 26.10](https://rocm.docs.amd.com/projects/lifescience/en/docs-26.10/) release . There are no changes to those components in the current release.
 
 ```
-
-
-## Detailed component changes
-
-The following sections describe changes to the AMD Life Science components.
-
-### geometric-nn-ops (1.0.0)
-
-This release is the first release of geometric-nn-ops and includes the following enhancements:
-
-#### Added
-
-- **Fused triangle attention:** `triangle_attention` has native Triton forward and backward passes. It supports an optional pair bias and a boolean key mask. It runs bf16, fp16, and fp32. `dynamic=True` avoids recompiling for each sequence length. `use_exp2=True` selects a base-2 exponential softmax.
-
-- **Triangle multiplicative update:** `triangle_multiplicative_update` has a fused Triton forward pass and a `cuequivariance`-compatible signature. When gradients are needed, it switches to a differentiable PyTorch implementation.
-
-- **Attention with pair bias:** `attention_pair_bias` implements Algorithm 24 from the AlphaFold 3 paper in PyTorch. The interface matches `cuequivariance` 0.9, and it can cache the projected pair bias.
-
-- **fp32 precision control:** The Triton kernels follow `torch.backends.cuda.matmul.fp32_precision`. With `"tf32"`, they use a matmul that is at least TF32-accurate, for example XF32 MFMA on AMD CDNA3.
-
-- **Removed bias arguments:** `attention_pair_bias` no longer accepts `ln_z_bias` or `proj_z_bias`. The softmax cancels these parameters, so they can't affect the output.
-
-- **Drop-in replacement for `cuequivariance_ops_torch`:** The `hipequivariance-ops-torch` package lets unmodified `cuequivariance_torch` 0.9.1 code run on AMD GPUs. The shim translates tensor layouts and output ranks to match `cuequivariance`.
-
-- **Installation guards:** Importing the shim raises an error if `cuequivariance-ops-torch` wheels are also installed. It warns if the installed `cuequivariance-torch` version isn't 0.9.1.
-
-#### Resolved issues
-
-These changes are in the triangle attention kernel originally contributed to OpenFold3.
-
-- Fixed NaN output in fp16 when a whole tile of keys was masked.
-
-- Fixed incorrect gradients for fully masked rows in the backward pass.
