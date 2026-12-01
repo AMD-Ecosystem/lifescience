@@ -5,7 +5,7 @@ defaults:
 root: index
 subtrees:
 - entries:
-  - file: RELEASE
+  - file: about/release-notes.md
     title: Release notes
   - file: about/compatibility-matrix
     title: Compatibility matrix
