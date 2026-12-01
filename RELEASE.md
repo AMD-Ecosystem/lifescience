@@ -1,18 +1,18 @@
 # AMD Life Science 26.11 release notes
 
-AMD Life Science 26.11 adds minimap2 2.31, DeepVariant 1.10.0, genomics-toolkit 26.11, and NVFlare 2.8.1. The release brings GPU-accelerated genomics to AMD Instinct, covering long-read and short-read alignment, deep-learning variant calling, an end-to-end FASTQ-to-VCF pipeline, and privacy-preserving federated learning.
+AMD Life Science 26.11 adds minimap2 2.31, DeepVariant 1.10.0, genomics-toolkit 26.11, and NVFlare 2.8.1. The release brings GPU-accelerated genomics to AMD Instinct—long-read and short-read alignment, deep-learning variant calling, an end-to-end FASTQ-to-VCF pipeline—plus privacy-preserving federated learning for regulated healthcare workloads.
 
 ## AMD Life Science release highlights
 
 The following are notable new features and improvements in AMD Life Science 26.11 since the release of 26.10. For detailed changes to individual components, see [detailed component changes](#detailed-component-changes).
 
-- **minimap2 2.31:** This is the first AMD Life Science release of minimap2. minimap2 is the standard open-source pairwise aligner for long reads and assemblies (Oxford Nanopore and PacBio HiFi/CLR). The GPU-accelerated chaining (`--gpu-chain`) and base-level alignment (`--gpu-align`) stages run on AMD Instinct GPUs via ROCm/HIP, while indexing and seeding remain on the CPU. Without the GPU options the binary is compatible with upstream minimap2 2.31 and produces identical output.
+- **minimap2 2.31:** This is the first AMD Life Science release of minimap2. minimap2 is the standard open-source pairwise aligner for long reads and assemblies (Oxford Nanopore and PacBio HiFi/CLR). It stays fully compatible with upstream minimap2 2.31, with the same command-line interface and identical output, and adds opt-in GPU acceleration: the `--gpu-chain` and `--gpu-align` options enable the chaining and base-level alignment stages, respectively, to run on AMD Instinct GPUs via ROCm/HIP, while indexing and seeding remain on the CPU.
 
-- **DeepVariant 1.10.0:** This is the first AMD Life Science release of DeepVariant, in early access. DeepVariant is Google's deep-learning germline variant caller that transforms aligned reads (BAM/CRAM) into high-accuracy VCF variant calls using a convolutional neural network. The ROCm port is framework-transparent—no model weights, C++ kernels, or inference logic are modified; only the build scripts move to TensorFlow on ROCm 2.19.1. GPU acceleration applies to the `call_variants` stage only.
+- **DeepVariant 1.10.0:** This is the first AMD Life Science release of DeepVariant, in early access. DeepVariant is Google's deep-learning germline variant caller that transforms aligned reads (BAM/CRAM) into high-accuracy VCF output using a convolutional neural network. The ROCm port is framework-transparent—no model weights, C++ kernels, or inference logic are modified; only the build scripts move to TensorFlow on ROCm 2.19.1. GPU acceleration applies to the `call_variants` stage only.
 
 - **genomics-toolkit 26.11:** This is the first AMD Life Science release of genomics-toolkit, in early access. genomics-toolkit is AMD's open, GPU-accelerated end-to-end genomics pipeline: raw reads (FASTQ) in, called variants (VCF) out, delivered as a single self-contained container. It supports both a long-read lane (minimap2 → Clair3) and a short-read lane (minimap2 → DeepVariant), with an optional joint-genotyping step via GLnexus.
 
-- **NVFlare 2.8.1:** This is the first AMD Life Science release of NVFlare. NVFlare is NVIDIA's open-source federated learning SDK, enabling multiple sites to train a shared model without sharing data, a data privacy pattern often required by healthcare regulations. The AMD enablement is framework-transparent: a single additive shim routes GPU discovery through `rocm-smi` when `nvidia-smi` is absent. No GPU kernels are written and the public API is unchanged.
+- **NVFlare 2.8.1:** This is the first AMD Life Science release of NVFlare, in early access. NVFlare is a fork of NVIDIA FLARE™, an open-source federated learning SDK enabling multiple sites to train a shared model without sharing data, a data privacy pattern often required by healthcare regulations. The AMD enablement is framework-transparent: a single additive shim routes GPU discovery through `rocm-smi` when `nvidia-smi` is absent. No GPU kernels are added, and the public API is unchanged.
 
 ## AMD Life Science components
 
@@ -109,7 +109,7 @@ This release is the first AMD Life Science release of NVFlare.
 
 #### Added
 
-- **AMD Instinct support:** A single additive shim enables GPU discovery via `rocm-smi` when `nvidia-smi` is absent. The NVIDIA path is untouched and no GPU kernels are added.
+- **AMD Instinct support:** A single additive shim enables GPU discovery via `rocm-smi` when `nvidia-smi` is absent. The NVIDIA® path is untouched and no GPU kernels are added.
 - **Full API compatibility:** The public NVFlare API is unchanged. Existing workflows run without code modifications.
 - **MONAI integration:** Supports privacy-preserving federated learning for medical imaging workloads that use MONAI.
 

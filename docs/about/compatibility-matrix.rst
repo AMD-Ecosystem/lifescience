@@ -21,7 +21,7 @@ The matrix lists AMD Life Science compatibility and system requirements across r
    +----------------------------+--------------------------------------+-------------------+--------------+----------------+----------------+
    |  AMD Life Science version  |  Added or updated components         | AMD Instinct™ GPU | ROCm version | Ubuntu version | Python version |
    +============================+======================================+===================+==============+================+================+
-   | :version-start:`26.11`     | `NVFlare 2.8.1                       | MI355X,           | 10.0.0       | 24.04,         | 3.12,          |
+   | :version-start:`26.11`     | `NVFlare 2.8.1 (EA)                  | MI355X,           | 10.0.0       | 24.04,         | 3.12,          |
    |                            | <https://rocm.docs.amd.com/projects/ | MI300X            |              | 26.04          | 3.14           |
    |                            | nvflare/en/docs-26.11/>`_            |                   |              |                |                |
    +                            +--------------------------------------+-------------------+--------------+----------------+----------------+

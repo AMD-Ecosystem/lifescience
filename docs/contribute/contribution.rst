@@ -19,3 +19,11 @@ To contribute to AMD Life Science, follow the contribution guidelines for each c
 - `Contributing to MONAI Model Zoo <https://github.com/AMD-Ecosystem/monai-model-zoo/blob/amd-develop/CONTRIBUTING.md>`_
 
 - `Contributing to geometric-nn-ops <https://github.com/ROCm/geometric-nn-ops/blob/main/CONTRIBUTING.md>`_
+
+- `Contributing to minimap2 <https://github.com/AMD-Ecosystem/minimap2/blob/amd-develop/CONTRIBUTING.md>`_
+
+- `Contributing to DeepVariant <https://github.com/AMD-Ecosystem/google-deepvariant/blob/amd-develop/CONTRIBUTING.md>`_
+
+- `Contributing to genomics-toolkit <https://github.com/AMD-Ecosystem/genomics-toolkit/blob/amd-develop/CONTRIBUTING.md>`_
+
+- `Contributing to NVFlare <https://github.com/AMD-Ecosystem/nvflare/blob/amd-develop/CONTRIBUTING.md>`_
