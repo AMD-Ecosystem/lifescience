@@ -25,8 +25,8 @@ The matrix lists AMD Life Science compatibility and system requirements across r
    |                            | <https://rocm.docs.amd.com/projects/ | MI300X            |              | 26.04          | 3.14           |
    |                            | nvflare/en/docs-26.11/>`_            |                   |              |                |                |
    +                            +--------------------------------------+-------------------+--------------+----------------+----------------+
-   |                            | `minimap2 2.31                       | MI355X,           | 10.0.0       | 24.04          | N/A            |
-   |                            | <https://rocm.docs.amd.com/projects/ | MI325X,           |              |                |                |
+   |                            | `minimap2 2.31                       | MI355X,           | 10.0.0       | 24.04,         | N/A            |
+   |                            | <https://rocm.docs.amd.com/projects/ | MI325X,           |              | 26.04          |                |
    |                            | minimap2/en/docs-26.11/>`_           | MI300X            |              |                |                |
    +                            +--------------------------------------+-------------------+--------------+----------------+----------------+
    |                            | `DeepVariant 1.10.0 (EA)             | MI355X,           | 10.0.0       | 24.04          | 3.12           |
