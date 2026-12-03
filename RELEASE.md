@@ -1,6 +1,6 @@
 # AMD Life Science 26.11 release notes
 
-AMD Life Science 26.11 adds minimap2 2.31, DeepVariant 1.10.0, genomics-toolkit 26.11, and NVFlare 2.8.1. The release brings GPU-accelerated genomics to AMD Instinct—long-read and short-read alignment, deep-learning variant calling, an end-to-end FASTQ-to-VCF pipeline—plus privacy-preserving federated learning for regulated healthcare workloads.
+AMD Life Science 26.11 adds minimap2 2.31, DeepVariant 1.10.0, genomics-toolkit 26.11, and NVFlare 2.8.1. The release brings GPU-accelerated genomics to AMD Instinct™—long-read and short-read alignment, deep-learning variant calling, an end-to-end FASTQ-to-VCF pipeline—plus privacy-preserving federated learning for regulated healthcare workloads.
 
 ## AMD Life Science release highlights
 
