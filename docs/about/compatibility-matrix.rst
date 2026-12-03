@@ -19,8 +19,24 @@ The matrix lists AMD Life Science compatibility and system requirements across r
    :class: compat-matrix format-big-table
 
    +----------------------------+--------------------------------------+-------------------+--------------+----------------+----------------+
-   |  AMD Life Science version  |  Supported component                 | AMD Instinct™ GPU | ROCm version | Ubuntu version | Python version |
+   |  AMD Life Science version  |  Added or updated components         | AMD Instinct™ GPU | ROCm version | Ubuntu version | Python version |
    +============================+======================================+===================+==============+================+================+
+   | :version-start:`26.11`     | `NVFlare 2.8.1 (EA)                  | MI355X,           | 10.0.0       | 24.04,         | 3.12,          |
+   |                            | <https://rocm.docs.amd.com/projects/ | MI300X            |              | 26.04          | 3.14           |
+   |                            | nvflare/en/docs-26.11/>`_            |                   |              |                |                |
+   +                            +--------------------------------------+-------------------+--------------+----------------+----------------+
+   |                            | `minimap2 2.31                       | MI355X,           | 10.0.0       | 24.04,         | N/A            |
+   |                            | <https://rocm.docs.amd.com/projects/ | MI325X,           |              | 26.04          |                |
+   |                            | minimap2/en/docs-26.11/>`_           | MI300X            |              |                |                |
+   +                            +--------------------------------------+-------------------+--------------+----------------+----------------+
+   |                            | `DeepVariant 1.10.0 (EA)             | MI355X,           | 10.0.0       | 24.04          | 3.12           |
+   |                            | <https://rocm.docs.amd.com/projects/ | MI325X,           |              |                |                |
+   |                            | deepvariant/en/docs-26.11/>`_        | MI300X            |              |                |                |
+   +                            +--------------------------------------+-------------------+--------------+----------------+----------------+
+   |                            | `genomics-toolkit 26.11 (EA)         | MI355X,           | 10.0.0       | 24.04          | 3.12           |
+   |                            | <https://rocm.docs.amd.com/projects/ | MI325X,           |              |                |                |
+   |                            | genomics-toolkit/en/docs-26.11/>`_   | MI300X            |              |                |                |
+   +----------------------------+--------------------------------------+-------------------+--------------+----------------+----------------+
    | :version-start:`26.10`     | `geometric-nn-ops 1.0.0              | MI355X,           | 10.1.0,      | 24.04          | 3.12           |
    |                            | <https://rocm.docs.amd.com/projects/ | MI325X,           | 10.0.0       |                |                |
    |                            | geometric-nn-ops/en/docs-26.10/>`_   | MI300X            |              |                |                |
