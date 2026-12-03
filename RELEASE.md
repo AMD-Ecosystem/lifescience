@@ -109,7 +109,7 @@ This release is the first AMD Life Science release of NVFlare.
 
 #### Added
 
-- **AMD Instinct support:** A single additive shim enables GPU discovery via `rocm-smi` when `nvidia-smi` is absent. The NVIDIA® path is untouched and no GPU kernels are added.
+- **AMD Instinct support:** A single additive shim enables GPU discovery via `rocm-smi` when `nvidia-smi` is absent. The CUDA path is untouched and no GPU kernels are added.
 - **Full API compatibility:** The public NVFlare API is unchanged. Existing workflows run without code modifications.
 - **MONAI integration:** Supports privacy-preserving federated learning for medical imaging workloads that use MONAI.
 
