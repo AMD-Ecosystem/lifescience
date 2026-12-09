@@ -22,7 +22,7 @@ The AMD Life Science libraries provide the following tools for life science acce
 - **genomics-toolkit**: AMD's open, GPU-accelerated genomics stack for end-to-end secondary analysis — raw reads (FASTQ) to called variants (VCF) — on AMD Instinct GPUs.
 - **NVFlare**: A framework-transparent enablement of the upstream NVIDIA FLARE™ privacy-preserving federated learning SDK on AMD Instinct GPUs via PyTorch on ROCm, with no code changes required.
 
-These components run independently or be combined into end-to-end workflows, covering imaging, genomics, and federated learning for life science and healthcare on AMD GPUs.
+These components can run independently or be combined into end-to-end workflows, covering imaging, genomics, and federated learning for life science and healthcare on AMD GPUs.
 
 .. grid:: 2
   :gutter: 3
