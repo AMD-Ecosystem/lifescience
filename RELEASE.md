@@ -12,7 +12,7 @@ The following are notable new features and improvements in AMD Life Science 26.1
 
 - **genomics-toolkit 26.11:** This is the first AMD Life Science release of genomics-toolkit, in early access. genomics-toolkit is AMD's open, GPU-accelerated end-to-end genomics pipeline: raw reads (FASTQ) in, called variants (VCF) out, delivered as a single self-contained container. It supports both a long-read lane (minimap2 → Clair3) and a short-read lane (minimap2 → DeepVariant), with an optional joint-genotyping step via GLnexus.
 
-- **NVFlare 2.8.1:** This is the first AMD Life Science release of NVFlare, in early access. NVFlare is a fork of NVIDIA FLARE™, an open-source federated learning SDK enabling multiple sites to train a shared model without sharing data, a data privacy pattern often required by healthcare regulations. The AMD enablement is framework-transparent: a single additive shim routes GPU discovery through `rocm-smi` when `nvidia-smi` is absent. No GPU kernels are added, and the public API is unchanged.
+- **NVFlare 2.8.1:** This is the first AMD Life Science release of NVFlare, in early access. NVFlare is a fork of NVFLARE, an open-source federated learning SDK enabling multiple sites to train a shared model without sharing data, a data privacy pattern often required by healthcare regulations. The AMD enablement is framework-transparent: a single additive shim routes GPU discovery through `rocm-smi` when `nvidia-smi` is absent. No GPU kernels are added, and the public API is unchanged.
 
 ## AMD Life Science components
 
