@@ -33,6 +33,8 @@ The matrix lists AMD Life Science compatibility and system requirements across r
    |                            | <https://rocm.docs.amd.com/projects/ | MI325X,           |              | |br|           |                           |
    |                            | minimap2/en/docs-26.11/>`_           | MI300X            |              | Ubuntu 26.04,  |                           |
    |                            |                                      |                   |              | |br|           |                           |
+   |                            |                                      |                   |              | RHEL 9.8,      |                           |
+   |                            |                                      |                   |              | |br|           |                           |
    |                            |                                      |                   |              | SLES 15.7      |                           |
    +                            +--------------------------------------+-------------------+--------------+----------------+---------------------------+
    |                            | `DeepVariant 1.10.0 (EA)             | MI355X,           | 10.0.0       | Ubuntu 24.04   | 3.12                      |
