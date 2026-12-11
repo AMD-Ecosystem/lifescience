@@ -105,8 +105,8 @@ This release is the first AMD Life Science release of minimap2.
 
 #### Added
 
-- **GPU chaining:** The `--gpu-chain` flag offloads the chaining stage to AMD Instinct GPUs via ROCm/HIP, delivering up to 2.34× speedup over upstream on map-pb workloads on MI355X with 16 threads.
-- **GPU alignment:** The `--gpu-align` flag offloads base-level alignment to the GPU. GPU alignment kernels are bit-identical to the upstream CPU SSE kernels.
+- **GPU chaining:** The `--gpu-chain` flag offloads the chaining stage to AMD Instinct GPUs via ROCm/HIP. It is slower than CPU chaining in this release. Use `--gpu-chain-exact` when output identical to the CPU is required.
+- **GPU alignment:** The `--gpu-align` flag offloads base-level alignment to the GPU, delivering 2.34× on `map-pb`, 1.08× on `map-ont` and 0.99× on `map-hifi`, measured on MI355X at 16 threads relative to upstream minimap2 2.31 on the same host. On large data sets a small share of reads (below 1%) can get a different CIGAR representing an equally good alignment, because ties are broken differently from the CPU kernel.
 - **Broad OS support:** Native packages (`.deb`, `.rpm`) validated on Ubuntu 24.04, Ubuntu 26.04, RHEL 9, and SLES 15.7.
 
 ---
