@@ -12,6 +12,10 @@
 AMD Life Science compatibility matrix
 ***************************************
 
+.. note::
+
+   Each component appears under the AMD Life Science release that last updated it. Components not listed under 26.11 are unchanged: hipCIM 26.06.00, MONAI 1.6.0 on ROCm, MONAI Model Zoo 26.08, and MONAILabel 0.8.5 (26.08), and geometric-nn-ops 1.0.0 (26.10).
+
 The matrix lists AMD Life Science compatibility and system requirements across releases.
 
 .. role:: version-start
