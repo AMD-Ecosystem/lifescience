@@ -14,7 +14,7 @@ The following are notable new features and improvements in AMD Life Science 26.1
 
 - **DeepVariant 1.10.0 (early access):** DeepVariant is Google's deep-learning germline variant caller, which turns aligned reads (BAM/CRAM) into high-accuracy VCF output. The ROCm port changes only the build scripts, which target TensorFlow 2.19.1 on ROCm. Model weights, C++ kernels, and inference logic are unchanged. GPU acceleration applies to the `call_variants` stage only.
 
-- **genomics-toolkit 26.11 (early access):** genomics-toolkit is AMD's open, GPU-accelerated genomics pipeline. It takes raw reads (FASTQ) to called variants (VCF) from a single container, with long-read and short-read lanes and optional joint genotyping.
+- **genomics-toolkit 26.11 (early access):** genomics-toolkit is AMD's open, GPU-accelerated genomics pipeline. It takes raw reads (FASTQ) to called variants (VCF) from a single container, with long-read and short-read lanes and optional joint genotyping for short-read samples.
 
 - **NVFlare 2.8.1 (early access):** NVFlare is a fork of NVFLARE, an open-source federated learning SDK that lets multiple sites train a shared model without sharing data, a privacy pattern often required in healthcare. This release adds AMD Instinct GPU support without changing the public API.
 
@@ -129,7 +129,7 @@ This release is the first AMD Life Science release of genomics-toolkit.
 
 #### Added
 
-- **End-to-end genomics pipeline:** A single container covering FASTQ to VCF for both long-read (minimap2 → Clair3) and short-read (minimap2 → DeepVariant) lanes, with joint genotyping via GLnexus.
+- **End-to-end genomics pipeline:** A single container covering FASTQ to VCF for both long-read (minimap2 → Clair3) and short-read (minimap2 → DeepVariant) lanes, with joint genotyping via GLnexus for short-read samples. Joint genotyping of long-read samples is not supported in this release: the long-read pipeline does not emit gVCFs.
 - **Unified image:** All components run standalone or as an integrated pipeline from the same image.
 - **Validated accuracy:** GIAB HG003 long-read SNP F1 0.99876, INDEL F1 0.83019; short-read SNP F1 0.99719, INDEL F1 0.99675.
 
