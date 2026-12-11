@@ -10,7 +10,7 @@ AMD Life Science 26.11 introduces four new components (minimap2, DeepVariant, ge
 
 The following are notable new features and improvements in AMD Life Science 26.11 since the release of 26.10. For detailed changes to individual components, see [detailed component changes](#detailed-component-changes).
 
-- **minimap2 2.31:** minimap2 is the standard open-source pairwise aligner for long reads and assemblies from Oxford Nanopore and PacBio HiFi/CLR. It produces output identical to upstream minimap2 2.31, with the same command-line interface. It adds optional GPU acceleration for the chaining and base-level alignment stages. Indexing and seeding stay on the CPU.
+- **minimap2 2.31:** minimap2 is the standard open-source pairwise aligner for long reads and assemblies from Oxford Nanopore and PacBio HiFi/CLR. It produces output identical to upstream minimap2 2.31, with the same command-line interface and identical output when the GPU options are not used. It adds optional GPU acceleration for the chaining and base-level alignment stages. Indexing and seeding stay on the CPU.
 
 - **DeepVariant 1.10.0 (early access):** DeepVariant is Google's deep-learning germline variant caller, which turns aligned reads (BAM/CRAM) into high-accuracy VCF output. The ROCm port changes only the build scripts, which target TensorFlow 2.19.1 on ROCm. Model weights, C++ kernels, and inference logic are unchanged. GPU acceleration applies to the `call_variants` stage only.
 
