@@ -4,7 +4,7 @@
   <meta name="keywords" content="documentation, release history, ROCm-LS, AMD ROCm-LS">
 </head>
 
-# ROCm release history
+# AMD Life Science release history
 
 | Version | Release date |
 | ------- | ------------ |
