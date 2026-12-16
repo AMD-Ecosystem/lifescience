@@ -20,7 +20,7 @@ The AMD Life Science libraries provide the following tools for life science acce
 - **minimap2**: A GPU-accelerated pairwise sequence aligner for long reads and assemblies, supporting Oxford Nanopore and PacBio reads against large reference genomes on AMD Instinct GPUs.
 - **DeepVariant**: Google's deep-learning germline variant caller, enabled on AMD Instinct GPUs via TensorFlow on ROCm, with accuracy identical to the upstream release.
 - **genomics-toolkit**: AMD's open, GPU-accelerated genomics stack for end-to-end secondary analysis — raw reads (FASTQ) to called variants (VCF) — on AMD Instinct GPUs.
-- **NVFlare**: A framework-transparent enablement of the upstream NVIDIA FLARE™ privacy-preserving federated learning SDK on AMD Instinct GPUs via PyTorch on ROCm, with no code changes required.
+- **NVFlare**: A framework-transparent, privacy-preserving federated learning SDK on AMD Instinct GPUs via PyTorch on ROCm.
 
 These components can run independently or be combined into end-to-end workflows, covering imaging, genomics, and federated learning for life science and healthcare on AMD GPUs.
 
