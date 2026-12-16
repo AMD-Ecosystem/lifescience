@@ -97,3 +97,5 @@ The matrix lists AMD Life Science compatibility and system requirements across r
    |                            | <https://rocm.docs.amd.com/projects  |                   |              |                |                           |
    |                            | /hipCIM/en/docs-25.06/>`_            |                   |              |                |                           |
    +----------------------------+--------------------------------------+-------------------+--------------+----------------+---------------------------+
+
+\(EA\) Early Access: the component is functional and supported but may have feature or platform limitations compared to a generally available release.
