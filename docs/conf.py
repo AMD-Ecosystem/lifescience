@@ -37,7 +37,12 @@ all_article_info_author = ""
 html_theme = "rocm_docs_theme"
 html_theme_options = {
     "flavor": "rocm-ls",
-    # Add any additional theme options here
+    "repository_url": "https://github.com/AMD-Ecosystem/lifescience",
+    "path_to_docs": "docs",
+    "repository_branch": "docs/26.11",
+    "use_repository_button": True,
+    "use_issues_button": True,
+    "use_download_button": True,
 }
 
 '''
