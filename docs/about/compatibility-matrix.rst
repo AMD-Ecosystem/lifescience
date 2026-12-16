@@ -98,4 +98,4 @@ The matrix lists AMD Life Science compatibility and system requirements across r
    |                            | /hipCIM/en/docs-25.06/>`_            |                   |              |                |                           |
    +----------------------------+--------------------------------------+-------------------+--------------+----------------+---------------------------+
 
-\(EA\) Early Access: the component is functional and supported but may have feature or platform limitations compared to a generally available release.
+\(EA\) indicates that the component is in an early access state. Running production workloads with the component is not recommended.
