@@ -16,7 +16,7 @@ AMD Life Science compatibility matrix
 
    Each component appears under the AMD Life Science release that last updated it. Components not listed under 26.11 are unchanged: hipCIM 26.06.00, MONAI 1.6.0 (26.08) on ROCm, MONAI Model Zoo 26.08, MONAILabel 0.8.5 (26.08), and geometric-nn-ops 1.0.0 (26.10).
 
-The matrix lists AMD Life Science compatibility and system requirements across releases.
+The matrix lists AMD Life Science compatibility and system requirements across releases. (EA) means early access. Don't run production workloads on EA components.
 
 .. role:: version-start
 
@@ -98,4 +98,4 @@ The matrix lists AMD Life Science compatibility and system requirements across r
    |                            | /hipCIM/en/docs-25.06/>`_            |                   |              |                |                           |
    +----------------------------+--------------------------------------+-------------------+--------------+----------------+---------------------------+
 
-\(EA\) indicates that the component is in an early access state. Running production workloads with the component is not recommended.
+
