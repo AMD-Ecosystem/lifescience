@@ -8,7 +8,7 @@
 
 | Version | Release date |
 | ------- | ------------ |
-| [26.11](https://rocm.docs.amd.com/projects/rocm-ls/en/docs-26.11/) | December 22, 2026 |
+| [26.11](https://rocm.docs.amd.com/projects/rocm-ls/en/docs-26.11/) | December 23, 2026 |
 | [26.10](https://rocm.docs.amd.com/projects/rocm-ls/en/docs-26.10/) | October 31, 2026 |
 | [26.08](https://rocm.docs.amd.com/projects/rocm-ls/en/docs-26.08/) | September 30, 2026 |
 | [26.03](https://rocm.docs.amd.com/projects/rocm-ls/en/docs-26.03/) | March 27, 2026 |
